@@ -4,8 +4,8 @@ Node.js + Express + TypeScript + MySQL/MariaDB.
 
 ## Pokretanje
 1. `npm install`
-2. Kopiraj `.env.example` u `.env` i podesi DB podatke i `JWT_SECRET`.
-3. Uvezi bazu: `mysql -u root -p < sql/schema.sql`
+2. Kopirati `.env.example` u `.env` i podesiti DB podatke i `JWT_SECRET`.
+3. Uvesti bazu: `mysql -u root -p < sql/schema.sql`
 4. `npm run dev` (razvoj) ili `npm run build && npm start`
 
 Front-end build (React) kopira se u folder `public/` i servira staticki.
